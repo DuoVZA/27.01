@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+    <script type="text/babel">
+
+
+        function Card(props) {
+            return (
+                <div className="card">
+                    <div className="header-badges">
+                        <div className="badge-action">{props.action}</div>
+                        <div className="icons-right">
+                            <div className="heart">♡</div>
+                            <div className="scales">
+                                <img src="1.png"/>
+                            </div>  
+                        </div>
+                    </div>
+
+                    <div className="image-wrapper">
+                        <img className="main" src={props.image} alt={props.name} />
+                        <div className="badge-winter">ЗИМОВИЙ<br />РОЗПРОДАЖ</div>
+                    </div>
+
+                    <div className="content">
+                        <div className="title">{props.name}</div>
+
+                        <div className="price-row">
+                            <div className="price">{props.price} ₴</div>
+                            <div className="cart-icon">🛒</div>
+                        </div>
+
+                        <div className="delivery">Безкоштовна доставка</div>
+                    </div>
+                </div>
+            );
+        }
+
+        function CardGroup() {
+            return (
+                <div id="container">
+                    <Card
+                        action="Топ продажу!"
+                        image="https://content.rozetka.com.ua/goods/images/big/620055880.jpg"
+                        name="Монітор 27'' Samsung Odyssey G50D"
+                        price="10 299"
+                    />
+                    <Card
+                        action="Акція"
+                        image="https://content2.rozetka.com.ua/goods/images/big/616024284.jpg"
+                        name="Монітор 27'' Samsung Odyssey OLED G5"
+                        price="22 999"
+                    />
+                    <Card
+                        action="Акція"
+                        image="https://content.rozetka.com.ua/goods/images/big_tile/575061661.jpg"
+                        name="Монітор 27'' Samsung Odyssey OLED G8 G81SF Gaming Monitor"
+                        price="39 999"
+                    />
+                    <Card
+                        action="Акція"
+                        image="https://content.rozetka.com.ua/goods/images/big/616035705.jpg"
+                        name="Монітор 27'' Samsung Odyssey G5"
+                        price="8 599"
+                    />
+                    <Card
+                        action="Акція"
+                        image="https://content1.rozetka.com.ua/goods/images/big_tile/616065087.jpg"
+                        name="Монітор 27'' Samsung Odyssey G6"
+                        price="16 999"
+                    />
+                    <Card
+                        action="Топ продажу!"
+                        image="https://content2.rozetka.com.ua/goods/images/big_tile/620056069.jpg"
+                        name="Монітор 27'' Samsung Odyssey G3"
+                        price="10 299"
+                    />
+                    <Card
+                        action="Акція"
+                        image="https://content1.rozetka.com.ua/goods/images/big_tile/575059427.jpg"
+                        name="Монітор 27'' Samsung Odyssey G7"
+                        price="22 999"
+                    />
+                    <Card
+                        action="Акція"
+                        image="https://content.rozetka.com.ua/goods/images/big_tile/575059899.jpg"
+                        name="Монітор 27'' Samsung Odyssey G5"
+                        price="39 999"
+                    />
+                    <Card
+                        action="Акція"
+                        image="https://content.rozetka.com.ua/goods/images/big_tile/620056088.jpg"
+                        name="Монітор 27'' Samsung Odyssey OLED G6"
+                        price="8 599"
+                    />
+                    <Card
+                        action="Акція"
+                        image="https://content2.rozetka.com.ua/goods/images/big_tile/575062119.jpg"
+                        name="Монітор 27'' Samsung Odyssey OLED G6"
+                        price="16 999"
+                    />
+                </div>
+            );
+        }
+    </script>
+</head>
+
+<body>
+    <div id="root"></div>
+
+    <script type="text/babel">
+
+        ReactDOM.createRoot(document.getElementById("root"))
+            .render(
+                <div>
+                    <CardGroup />
+                </div>
+            );
+
+
+
+
+
+
+
+    </script>
+
+
+</body>
+
+</html>
